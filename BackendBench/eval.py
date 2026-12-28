@@ -84,7 +84,7 @@ def _allclose(a, b, atol=1e-2, rtol=1e-2):
 
 def allclose(a, b, atol=1e-2, rtol=1e-2):
     try:
-        _allclose(a, b)
+        _allclose(a, b, atol=atol, rtol=rtol)
         return True
     except Exception:
         return False
